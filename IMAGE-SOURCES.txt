@@ -1,0 +1,500 @@
+GMADDON — IMAGE SOURCES
+Các ảnh bên dưới là ảnh minh họa từ trang dự án, trang tác giả hoặc nguồn giới thiệu add-on/resource pack tương ứng.
+Một số pack cùng nhóm tính năng dùng ảnh minh họa gần chủ đề khi không tìm thấy screenshot riêng. Các ảnh được tải trực tiếp từ URL nguồn khi trang GMAddon hiển thị; không được nhúng vào gói Minecraft.
+Nếu ảnh nguồn bị gỡ hoặc chặn hotlink, thẻ sẽ tự hiện lại icon dự phòng.
+
+Ore Boost V2
+  Alt: Ore Boost V2: quặng trong hang
+  URL: https://media.forgecdn.net/attachments/2113/498/mcpedl-jpg.jpg
+
+Higher Discount From Cured Villagers
+  Alt: Higher Discount: giao dịch với dân làng đã chữa
+  URL: https://i.ytimg.com/vi/2_rR7YfP128/maxresdefault.jpg
+
+Pickup & Carry
+  Alt: Pickup & Carry: nhấc và di chuyển khối
+  URL: https://modbay.org/uploads/posts/2023-01/pick-up-and-carry-chaining-support-screenshot-1.jpg
+
+Immortal Dogs
+  Alt: Immortal Dogs: chó đồng hành trong rừng
+  URL: https://cdn.getmcpe.com/mods/immortal-dogs/immortal-dogs-screenshot-01.webp
+
+More Body Actions + Pickup & Carry
+  Alt: Pickup & Carry kết hợp hoạt ảnh nhân vật
+  URL: https://modbay.org/uploads/posts/2023-01/pick-up-and-carry-chaining-support-screenshot-1.jpg
+
+More Body Actions
+  Alt: More Body Actions: hoạt ảnh nhân vật
+  URL: https://www.9minecraft.net/wp-content/uploads/2022/08/51-More-Body-Actions.png
+
+Multiplayer Waypoint System
+  Alt: Multiplayer Waypoint System: menu waypoint
+  URL: https://modbay.org/uploads/posts/2023-09/multiplayer-waypoint-system-my-published-waypoints-menu.png
+
+Better Skin Deep
+  Alt: Tùy biến lớp hiển thị skin nhân vật
+  URL: https://www.9minecraft.net/wp-content/uploads/2024/10/3D-Skin-Layer-Texture-Pack-MCPE-3.png
+
+Vein Miner + Tree Miner
+  Alt: Vein Miner và Tree Miner: khai thác theo cụm
+  URL: https://media.forgecdn.net/attachments/1803/347/curseforge_banner-png.png
+
+Holograms on Dropped Items
+  Alt: Holograms on Dropped Items: tên vật phẩm nổi
+  URL: https://modbay.org/uploads/posts/2023-02/holograms-on-dropped-items-item-names-holograms-config-menu.gif
+
+Silk Touch Spawners
+  Alt: Silk Touch Spawners: khối spawner
+  URL: https://www.9minecraft.net/wp-content/uploads/2023/09/Silk-Touch-Spawners-Addon-MCPE-1.gif
+
+Furniture - Block Decor 2.0
+  Alt: Block Decor: đồ nội thất trong nhà
+  URL: https://i0.wp.com/mcpeaddons.com/wp-content/uploads/2023/08/image-13-3.jpg?resize=662%2C556&ssl=1
+
+Builder's Wand
+  Alt: Builder's Wand: công cụ xây dựng
+  URL: https://www.9minecraft.net/wp-content/uploads/2024/07/Fantastic-Builder-Wand-Addon-MCPE-2.png
+
+Java Regeneration & Saturation
+  Alt: Java Regeneration & Saturation: hiệu ứng hồi phục
+  URL: https://storage.dlcfun.com/dlcfun-public/images/addons/0ef6ae661e711af5997b7bbcb8a8d57d.jpg
+
+Morphing Bracelet
+  Alt: Morphing Bracelet: vòng tay biến hình
+  URL: https://images.sftcdn.net/images/t_app-cover-l%2Cf_auto/p/581ba1e3-2154-49a1-97e3-8fef09af86cb/137971761/morphing-bracelet-addon-mcpe-screenshot.png
+
+Structures In Just One Click
+  Alt: Structures In Just One Click: công cụ dựng công trình
+  URL: https://images.bannerbear.com/direct/4mGpW3zwpg0ZK0AxQw/requests/000/149/419/638/Klp7yZbnLzX8MrZMz3jOX9rmG/9bde1b9a0dafddb33d97901a9080fd15692335e1.jpg
+
+OTG Backpack
+  Alt: OTG Backpack: giao diện balo
+  URL: https://media.forgecdn.net/attachments/description/1494679/description_686da21c-f496-4bd1-933e-a6e95889b331.png
+
+Connected Glass
+  Alt: Connected Glass: kính nối liền
+  URL: https://www.mc-mod.net/wp-content/uploads/2023/10/23-Connected-Glass.jpg
+
+Immortal Horses
+  Alt: Immortal Horses: ngựa đồng hành
+  URL: https://media.forgecdn.net/attachments/2113/588/mcpedl-jpg.jpg
+
+Tree Physics
+  Alt: Tree Physics: cây đổ theo vật lý
+  URL: https://mcpedude.com/wp-content/uploads/2025/11/picsart_25-11-07_17-16-32-4646245355872632929194-1024x576.jpg
+
+Mob News - Talking Mobs
+  Alt: Mob News: dân làng và mob hội thoại
+  URL: https://media.forgecdn.net/attachments/2344/732/mobnews1-jpg.jpg
+
+Sync Minecraft Time
+  Alt: Sync Minecraft Time: đồng bộ thời gian
+  URL: https://modbay.org/uploads/posts/2023-10/sync-minecraft-time-with-real-time-main-cover.png
+
+Kaleidoscope Cookery
+  Alt: Kaleidoscope Cookery: bàn tiệc và món ăn
+  URL: https://ru-minecraft.ru/uploads/posts/2026-03/1773333398_14c5d260-7ec2-4766-ae8f-6c00188a7d24-png.png
+
+monoDeco Gen 7 Furniture
+  Alt: monoDeco Gen 7: bộ sưu tập nội thất
+  URL: https://media.forgecdn.net/attachments/1799/294/screenshot-2026-07-01-163826-png.png
+
+Turbo Commands
+  Alt: Turbo Commands: giao diện lệnh
+  URL: https://r2.mcpedl.com/submissions/161947/images/turbo-commands--11910_2.gif
+
+Core Craft: Ambience Add-On
+  Alt: Core Craft Ambience: cảnh quan môi trường Minecraft
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/11/Newb-X-Horizon-Shader-MCPE-1.png
+
+ZenXveda Dynamic Lights
+  Alt: ZenXveda Dynamic Lights: nguồn sáng động
+  URL: https://media.forgecdn.net/attachments/1761/612/2-2-1-png.png
+
+DH Animals+
+  Alt: Động vật trong thế giới Minecraft
+  URL: https://media.forgecdn.net/attachments/1599/321/135437-png.png
+
+Advanced Building
+  Alt: Advanced Building: công cụ dựng khối
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/02/Build-Wand-Addon-MCPE-5.jpg
+
+Simmerfield: Farming & Cooking
+  Alt: Farming & Cooking: chăm sóc nông trại
+  URL: https://media.forgecdn.net/attachments/description/1516491/description_715290d2-7eec-4a11-9b58-726c6145e4c0.png
+
+Frame & Pane
+  Alt: Frame & Pane: khung kính và ô kính
+  URL: https://www.mc-mod.net/wp-content/uploads/2023/10/25-Connected-Glass.jpg
+
+Effortless Structure
+  Alt: Effortless Structure: dựng công trình nhanh
+  URL: https://images.bannerbear.com/direct/4mGpW3zwpg0ZK0AxQw/requests/000/149/419/638/Klp7yZbnLzX8MrZMz3jOX9rmG/9bde1b9a0dafddb33d97901a9080fd15692335e1.jpg
+
+Meadow Life – Cozy Farming
+  Alt: Meadow Life: nông trại và chăn nuôi
+  URL: https://media.forgecdn.net/attachments/description/1516491/description_715290d2-7eec-4a11-9b58-726c6145e4c0.png
+
+Essential Utilities
+  Alt: Essential Utilities: giao diện tiện ích và vật phẩm
+  URL: https://media.forgecdn.net/attachments/description/1494679/description_686da21c-f496-4bd1-933e-a6e95889b331.png
+
+Bloom & Harvest
+  Alt: Bloom & Harvest: mùa vụ và cây trồng
+  URL: https://media.forgecdn.net/attachments/description/1516491/description_715290d2-7eec-4a11-9b58-726c6145e4c0.png
+
+Gacha Pet
+  Alt: Gacha Pet: bộ sưu tập thú cưng
+  URL: https://media.forgecdn.net/attachments/2222/203/gacha_pet_mcpedl_header-jpg.jpg
+
+Realistic Blocks
+  Alt: Realistic Blocks: hình ảnh khối và sinh vật chi tiết
+  URL: https://optimumrealism.com/images/gallery/album/thumb/golem.webp
+
+Blueprint Builder: Auto Build Drone
+  Alt: Blueprint Builder: bản dựng hologram
+  URL: https://i.ibb.co/B2CqJJkG/01-Hologram-shows-up.webp
+
+Cozy Home
+  Alt: Cozy Home: phòng khách và nội thất
+  URL: https://storage.dlcfun.com/dlcfun-public/description/473659e46c2ebeb6553db54fb08a3f18.jpg
+
+Manual Pickup
+  Alt: Manual Pickup: thao tác nhấc vật thể
+  URL: https://modbay.org/uploads/posts/2023-01/pick-up-and-carry-chaining-support-screenshot-1.jpg
+
+Smart Storage – Remastered
+  Alt: Smart Storage: hệ thống lưu trữ
+  URL: https://fmcpe.com/uploads/posts/2024-10/storage-1.webp
+
+Living Room Decor
+  Alt: Living Room Decor: nội thất phòng khách
+  URL: https://media.forgecdn.net/attachments/1799/294/screenshot-2026-07-01-163826-png.png
+
+Keep Inventory (achievement friendly)
+  Alt: Keep Inventory: vật phẩm và balo
+  URL: https://media.forgecdn.net/attachments/description/1494679/description_686da21c-f496-4bd1-933e-a6e95889b331.png
+
+Farm & Feast
+  Alt: Farm & Feast: cảnh nông trại
+  URL: https://storage.dlcfun.com/dlcfun-public/images/addons/a7bbeb44e05d3b820483a1f62b68c94a.jpg
+
+Construct
+  Alt: Construct: bản dựng công trình
+  URL: https://i.ibb.co/B2CqJJkG/01-Hologram-shows-up.webp
+
+Nasa's Furniture Mega Pack
+  Alt: Nasa's Furniture: bộ sưu tập nội thất
+  URL: https://i0.wp.com/mcpeaddons.com/wp-content/uploads/2023/08/image-13-3.jpg?resize=662%2C556&ssl=1
+
+Um Furniture
+  Alt: Um Furniture: đồ nội thất hiện đại
+  URL: https://storage.dlcfun.com/dlcfun-public/images/addons/a2f014318d425201b93c2b26972b1803.jpg
+
+Waypoint Charm
+  Alt: Waypoint Charm: giao diện điểm đánh dấu
+  URL: https://modbay.org/uploads/posts/2023-09/multiplayer-waypoint-system-my-published-waypoints-menu.png
+
+Sakura Zen – Cozy Furniture
+  Alt: Sakura Zen: nội thất trang trí
+  URL: https://media.forgecdn.net/attachments/1799/294/screenshot-2026-07-01-163826-png.png
+
+Tree Capitator
+  Alt: Tree Capitator: chặt cây nhanh
+  URL: https://storage.dlcfun.com/dlcfun-public/images/addons/a7bbeb44e05d3b820483a1f62b68c94a.jpg
+
+Bare Bones Enhanced
+  Alt: Bare Bones Enhanced: phong cách texture tối giản
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/11/Bare-Bones-Texture-Pack-MCPE-2-scaled.jpg
+
+Nostalgic Textures
+  Alt: Nostalgic Textures: bảng texture hoài cổ
+  URL: https://media-cdn.bedrockexplorer.com/xO-osma9uiWLAYCMWRMmFbcvg3jaEmCXuQ-xwIN5_VI/fill/800/450/ce/1/aHR0cHM6Ly94Zm9yZ2Vhc3NldHMwMDEueGJveGxpdmUuY29tL3BmLW5hbWVzcGFjZS1iNjNhMDgwM2QzNjUzNjQzLzBjOThiZWQyLWVlNTktNGQ0Ni05MDI3LTI2NzJhYTkxNmQyNS9TY3JlZW5zaG90XzIuanBn/minecraft-marketplace-content-by-melonbp-nostalgia.png
+
+Solar Shaders
+  Alt: Solar Shaders: cảnh Minecraft với shader
+  URL: https://storage.dlcfun.com/dlcfun-public/description/cb1e620a489c5ed37ab0effffa082448.jpeg
+
+Night Vision Universal
+  Alt: Night Vision Universal: tầm nhìn trong bóng tối
+  URL: https://media.forgecdn.net/attachments/1381/346/1000737337-jpg.jpg
+
+RG Shader – RenderDragon
+  Alt: RenderDragon shader: cải thiện ánh sáng
+  URL: https://www.9minecraft.net/wp-content/uploads/2022/09/25-R-Drag-Shader-MCPE.jpg
+
+FPS Optimizer
+  Alt: FPS Optimizer: pack tối ưu hiệu năng
+  URL: https://media.forgecdn.net/attachments/1358/163/fps-booster-png.png
+
+BSLB Dreamy Visuals
+  Alt: BSLB Dreamy Visuals: hiệu ứng shader
+  URL: https://media.forgecdn.net/attachments/1550/552/5-png.png
+
+Newb Complementary Shader
+  Alt: Newb Complementary: cảnh shader Minecraft
+  URL: https://hostluz.com/wp-content/uploads/2025/02/shader-newb%403x-min-scaled.jpg
+
+Buildmatica
+  Alt: Buildmatica: hologram bản thiết kế
+  URL: https://i.ibb.co/B2CqJJkG/01-Hologram-shows-up.webp
+
+PandaMine Fullbright
+  Alt: PandaMine Fullbright: làm sáng khu vực tối
+  URL: https://modbay.org/uploads/posts/2025-07/340b9b84140428_pandamines-fullbright-night-vision-screenshot.webp
+
+Better Days Played
+  Alt: Better Days Played: bộ đếm ngày chơi
+  URL: https://media.forgecdn.net/attachments/1342/817/19194202-minecraft_xl-webp.webp
+
+Revolution Vibrant Visuals Renewed
+  Alt: Revolution Vibrant Visuals: màu sắc và ánh sáng
+  URL: https://www.mc-mod.net/wp-content/uploads/2025/12/Revolution-Vibrant-Visuals-Texture-Pack-MCPE-Thumbnail.png
+
+Ultimate Night Vision
+  Alt: Ultimate Night Vision: tầm nhìn ban đêm
+  URL: https://media.forgecdn.net/attachments/1381/346/1000737337-jpg.jpg
+
+Outline Texture Pack
+  Alt: Outline Texture Pack: viền texture
+  URL: https://media.forgecdn.net/attachments/1391/68/voxen-18-jpg-jpg.jpg
+
+Enchantment Outlines
+  Alt: Enchantment Outlines: vật phẩm có viền phù phép
+  URL: https://cdn.modrinth.com/data/jkvjEM8B/images/7e876109c13798b8fb28b37080fc943f6e4c67fb.png
+
+Definitive Vibrant Visuals
+  Alt: Definitive Vibrant Visuals: cải thiện màu sắc
+  URL: https://mcpehub.org/uploads/posts/2025-12/b9328a6852_definitive-vibrant-visuals-main.jpg
+
+Reef's Better Leaves
+  Alt: Better Leaves: cảnh cây cối trong Minecraft
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/11/Newb-X-Horizon-Shader-MCPE-1.png
+
+Horizon Shader
+  Alt: Horizon Shader: cảnh hồ và rừng
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/11/Newb-X-Horizon-Shader-MCPE-1.png
+
+DARK SOFT VISUALS
+  Alt: DARK SOFT VISUALS: hình ảnh shader dịu màu
+  URL: https://images.bannerbear.com/direct/4mGpW3zwpg0ZK0AxQw/requests/000/148/658/172/XwJBnmPj46wgk0A96vLqob2xG/70f142e9e054eff5e5a6c81f67b767c9bc489e0c.jpg
+
+THLanguage Bedrock
+  Alt: THLanguage Bedrock: giao diện Minecraft
+  URL: https://media.forgecdn.net/attachments/1232/253/creative-menu-png.png
+
+Mirai Shaders
+  Alt: Mirai Shaders: phong cảnh shader
+  URL: https://images.bannerbear.com/direct/4mGpW3zwpg0ZK0AxQw/requests/000/148/658/172/XwJBnmPj46wgk0A96vLqob2xG/70f142e9e054eff5e5a6c81f67b767c9bc489e0c.jpg
+
+ZenXveda Shaders
+  Alt: ZenXveda Shaders: hiệu ứng ánh sáng
+  URL: https://media.forgecdn.net/attachments/1761/612/2-2-1-png.png
+
+Optimum Realism
+  Alt: Optimum Realism: texture độ chân thực cao
+  URL: https://optimumrealism.com/images/gallery/album/thumb/golem.webp
+
+PandaMine's 3D Skin Layer
+  Alt: 3D Skin Layer: lớp skin nhân vật
+  URL: https://www.9minecraft.net/wp-content/uploads/2024/10/3D-Skin-Layer-Texture-Pack-MCPE-3.png
+
+Newb X Dragon Shader
+  Alt: Newb X Dragon Shader: cảnh shader
+  URL: https://images.bannerbear.com/direct/4mGpW3zwpg0ZK0AxQw/requests/000/149/693/731/g4ZpR2ONeYJmRVb3QEqvo9WBA/af616221a8873daed799e9afa2ba873cac5c69ff.jpg
+
+House Builder
+  Alt: House Builder: thư viện bản thiết kế nhà
+  URL: https://i.ibb.co/N2jktJSM/12-Buildmatica-menu.png
+
+Mob Crops
+  Alt: Mob Crops: cây trồng và vật phẩm từ mob
+  URL: https://mc-addons.com/uploads/posts/2025-01/1737573240_mob-crops_2-1.jpeg
+
+Modern Furniture | +750 Blocks
+  Alt: Modern Furniture: bộ sưu tập đồ nội thất
+  URL: https://modbay.org/uploads/posts/2025-05/5d1f2caa10_modern-furniture-addon-cover.webp
+
+FURNICRAFT ~ Furniture
+  Alt: Furnicraft: đồ nội thất trang trí
+  URL: https://i0.wp.com/mcpeaddons.com/wp-content/uploads/2023/08/image-13-3.jpg?resize=662%2C556&ssl=1
+
+Asian Furniture
+  Alt: Asian Furniture: nội thất trong nhà
+  URL: https://storage.dlcfun.com/dlcfun-public/description/473659e46c2ebeb6553db54fb08a3f18.jpg
+
+FPS Booster Plus
+  Alt: FPS Booster Plus: pack tăng hiệu năng
+  URL: https://media.forgecdn.net/attachments/1540/45/img_20260218_125014-jpg.jpg
+
+Peak Performance (FPS Booster)
+  Alt: Peak Performance: hình minh họa FPS booster
+  URL: https://media.forgecdn.net/attachments/1358/163/fps-booster-png.png
+
+OptiMax | Ultimate FPS Boost Pack
+  Alt: OptiMax: pack tối ưu FPS
+  URL: https://i.postimg.cc/zfPfVdqM/Picsart-26-02-09-14-17-41-055.png
+
+Bedrock Minimap & Compass
+  Alt: Minimap & Compass: giao diện điều hướng
+  URL: https://modbay.org/uploads/posts/2023-09/multiplayer-waypoint-system-my-published-waypoints-menu.png
+
+Realistic Koi
+  Alt: Realistic Koi: cá koi trong hồ
+  URL: https://media.forgecdn.net/attachments/2533/720/minecraft-for-windows-12_29_2026-1_14_23-am-png.png
+
+VulkanCore
+  Alt: VulkanCore: hình ảnh kết xuất đồ họa
+  URL: https://media.forgecdn.net/attachments/1828/646/1000105359-png.png
+
+Distant Horizons PE — Bedrock Distant Terrain (Unofficial)
+  Alt: Distant Horizons PE: cảnh quan nhìn xa
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/11/Newb-X-Horizon-Shader-MCPE-1.png
+
+Dragon Riders: Hatch, Train & Fly
+  Alt: Dragon Riders: cưỡi rồng trong thế giới Minecraft
+  URL: https://media-cdn.bedrockexplorer.com/L343jeV21B6N0EuKOd5JSWMKkTemjMcrwqE6fYrMfr0/fill/800/450/ce/1/aHR0cHM6Ly94Zm9yZ2Vhc3NldHMwMDIueGJveGxpdmUuY29tL3BmLXRpdGxlLWI2M2EwODAzZDM2NTM2NDMtMjBjYTIvZmNhODU0NzAtYjE1Ny00MDZiLWFmN2EtYTg3YjI2ZTI1NjE3L0RyYWdvbl9Xb3JsZF9fc2NyZWVuc2hvdF8yLmpwZw/minecraft-marketplace-content-by-team-vaeron-dragon-world.png
+
+Planes & Aircraft+
+  Alt: Planes & Aircraft: máy bay trong Minecraft
+  URL: https://media-cdn.bedrockexplorer.com/lnCwF8sYdNq_QbL6DjLwK-wIAZm1a47TOGe84m_vsPA/fill/800/450/ce/1/aHR0cHM6Ly94Zm9yZ2Vhc3NldHMwMDIueGJveGxpdmUuY29tL3BmLW5hbWVzcGFjZS1iNjNhMDgwM2QzNjUzNjQzLzBhYTJkZDc0LWQyNDQtNGJlNi1hNTg2LTY1ZjE4MzY4OTcyNi9QbGFuZXNfTWFya2V0aW5nU2NyZWVuc2hvdF80LmpwZw/minecraft-marketplace-content-by-kreatik-studios-planes-add-on.png
+
+Mutant Mounts
+  Alt: Mutant Mounts: sinh vật cưỡi trong Minecraft
+  URL: https://media-cdn.bedrockexplorer.com/L343jeV21B6N0EuKOd5JSWMKkTemjMcrwqE6fYrMfr0/fill/800/450/ce/1/aHR0cHM6Ly94Zm9yZ2Vhc3NldHMwMDIueGJveGxpdmUuY29tL3BmLXRpdGxlLWI2M2EwODAzZDM2NTM2NDMtMjBjYTIvZmNhODU0NzAtYjE1Ny00MDZiLWFmN2EtYTg3YjI2ZTI1NjE3L0RyYWdvbl9Xb3JsZF9fc2NyZWVuc2hvdF8yLmpwZw/minecraft-marketplace-content-by-team-vaeron-dragon-world.png
+
+Footprints: Snow, Sand & Mud Tracks
+  Alt: Footprints: dấu chân trên cát
+  URL: https://static.planetminecraft.com/files/image/minecraft/texture-pack/2025/585/19282994-thumbnail-footprints_xl.webp
+
+Better Weather Glass
+  Alt: Better Weather Glass: cảnh trời và nước
+  URL: https://www.9minecraft.net/wp-content/uploads/2025/11/Newb-X-Horizon-Shader-MCPE-1.png
+
+Living Villages+
+  Alt: Living Villages: khu làng Minecraft
+  URL: https://media.forgecdn.net/attachments/description/null/description_a898be95-202d-47e0-8510-98cd5f5c8186.png
+
+Coopworks
+  Alt: Coopworks: động vật trang trại
+  URL: https://media.forgecdn.net/attachments/1599/321/135437-png.png
+
+Untamed Wilds Port
+  Alt: Untamed Wilds: sinh vật hoang dã
+  URL: https://img.youtube.com/vi/xEun8nWtOLY/maxresdefault.jpg
+
+Pixels Real Fishing
+  Alt: Real Fishing: giao diện câu cá
+  URL: https://media.forgecdn.net/attachments/description/1419731/description_32ab61ac-9906-43e2-9b28-bacadc79fcb0.png
+
+Wilderness
+  Alt: Wilderness: khám phá thiên nhiên
+  URL: https://img.youtube.com/vi/xEun8nWtOLY/maxresdefault.jpg
+
+Animals Block
+  Alt: Animals Block: động vật trong Minecraft
+  URL: https://media.forgecdn.net/attachments/1599/321/135437-png.png
+
+FarmTech
+  Alt: FarmTech: thiết bị và khu vực trang trại
+  URL: https://media.forgecdn.net/attachments/description/1516491/description_715290d2-7eec-4a11-9b58-726c6145e4c0.png
+
+Realistic Lifestock
+  Alt: Realistic Lifestock: vật nuôi trong nông trại
+  URL: https://media.forgecdn.net/attachments/1599/321/135437-png.png
+
+Warthogs
+  Alt: Warthogs: động vật trong nông trại
+  URL: https://media.forgecdn.net/attachments/1581/740/addon-cover_20260314_210455_0000-jpg.jpg
+
+Better FPS
+  Alt: Better FPS: pack tối ưu hiệu năng
+  URL: https://i.postimg.cc/zfPfVdqM/Picsart-26-02-09-14-17-41-055.png
+
+Turbo FPS Boost
+  Alt: Turbo FPS Boost: pack tăng hiệu năng
+  URL: https://media.forgecdn.net/attachments/1540/45/img_20260218_125014-jpg.jpg
+
+SepWorks FPS Booster
+  Alt: SepWorks FPS Booster: pack tối ưu FPS
+  URL: https://media.forgecdn.net/attachments/1358/163/fps-booster-png.png
+
+Light FPS
+  Alt: Light FPS: pack tối ưu đồ họa
+  URL: https://i.postimg.cc/zfPfVdqM/Picsart-26-02-09-14-17-41-055.png
+
+Boosted FPS
+  Alt: Boosted FPS: pack tăng hiệu năng
+  URL: https://media.forgecdn.net/attachments/1358/163/fps-booster-png.png
+
+Optidium
+  Alt: Optidium: pack hiệu năng
+  URL: https://media.forgecdn.net/attachments/1540/45/img_20260218_125014-jpg.jpg
+
+Boostify FPS
+  Alt: Boostify FPS: pack tối ưu hiệu năng
+  URL: https://i.postimg.cc/zfPfVdqM/Picsart-26-02-09-14-17-41-055.png
+
+Kraftoid’s Modern Furniture
+  Alt: Kraftoid Modern Furniture: nội thất hiện đại
+  URL: https://storage.dlcfun.com/dlcfun-public/images/addons/a2f014318d425201b93c2b26972b1803.jpg
+
+Furniture Expansion - Vanilla Styled
+  Alt: Furniture Expansion: nội thất phong cách vanilla
+  URL: https://i0.wp.com/mcpeaddons.com/wp-content/uploads/2023/08/image-13-3.jpg?resize=662%2C556&ssl=1
+
+Bex’s Furniture!
+  Alt: Bex Furniture: nội thất trang trí
+  URL: https://media.forgecdn.net/attachments/1799/294/screenshot-2026-07-01-163826-png.png
+
+BONY162 Furniture Addon
+  Alt: BONY162 Furniture: phòng khách nội thất
+  URL: https://storage.dlcfun.com/dlcfun-public/description/473659e46c2ebeb6553db54fb08a3f18.jpg
+
+Furniture Craft
+  Alt: Furniture Craft: bộ sưu tập nội thất
+  URL: https://modbay.org/uploads/posts/2025-05/5d1f2caa10_modern-furniture-addon-cover.webp
+
+Lazy Farmer: Auto Ranch
+  Alt: Lazy Farmer: khu vực nông trại tự động
+  URL: https://media.forgecdn.net/attachments/description/1516491/description_715290d2-7eec-4a11-9b58-726c6145e4c0.png
+
+Tame A Animals!
+  Alt: Tame A Animals: động vật đồng hành
+  URL: https://cdn.getmcpe.com/mods/immortal-dogs/immortal-dogs-screenshot-01.webp
+
+AFK Farms
+  Alt: AFK Farms: hệ thống nông trại tự động
+  URL: https://images.chunk.gg/thumbnails/youtube/XBdkkezWCyQ/thumbnail-3c7ab9c7b08d3afb-1280.jpg
+
+Realístic Farm
+  Alt: Realistic Farm: vật nuôi và trang trại
+  URL: https://media.forgecdn.net/attachments/1599/321/135437-png.png
+
+Mob Grind
+  Alt: Mob Grind: hệ thống farm mob
+  URL: https://media.forgecdn.net/attachments/1791/791/87347-png.png
+
+Survival Reworked
+  Alt: Survival Reworked: thế giới sinh tồn mở rộng
+  URL: https://for-minecraft.com/uploads/posts/2023-08/1692981055_survival-reworked-4.jpg
+
+Realistic Survival
+  Alt: Realistic Survival: hệ thống nước sinh tồn
+  URL: https://modbay.org/uploads/posts/2025-01/realistic-survival-purified-water-storage-screenshot.jpg
+
+Faithful Bedrock Twin Pack
+  Alt: Faithful Bedrock: phong cách texture Faithful
+  URL: https://img.youtube.com/vi/h3n5cpOaZ1c/maxresdefault.jpg
+
+Clearstone Forged 64x
+  Alt: Clearstone Forged 64x: texture chi tiết
+  URL: https://optimumrealism.com/images/gallery/album/thumb/golem.webp
+
+Faithful Unified v3.7
+  Alt: Faithful Unified: phong cách texture Faithful
+  URL: https://img.youtube.com/vi/h3n5cpOaZ1c/maxresdefault.jpg
+
+
+Tổng mục có ảnh minh họa: 123/128.
+Các mục còn lại giữ icon gốc vì chưa tìm được ảnh đủ sát nội dung để tránh dùng ảnh sai.

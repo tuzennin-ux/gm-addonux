@@ -1,0 +1,147 @@
+GMAddon - DOI CHIEU PHIEN BAN / FILE ID
+Ngay cap nhat: 31-12-2026
+
+Tong so muc giu trong danh muc: 128
+So muc co File ID va phien ban cua file da doi chieu: 90
+So muc chua co du File ID de tao nut tai truc tiep: 33
+So muc da tat tai truc tiep trong giao dien: 5
+
+Quy tac:
+- Nut tai truc tiep chi hien file khi co File ID va danh sach Supported Game Versions gan voi chinh file do.
+- Chon mot phien ban Minecraft se loc cac file co khai bao ho tro phien ban do.
+- Muc chua xac minh File ID van giu duong dan trang nguon, khong tu gan ban 26.70.
+- Cac muc danh dau khong kha dung se khong tao link tai truc tiep.
+
+DANH SACH CO FILE DA DOI CHIEU:
+001. Ore Boost V2 | Project ID: 1564118 | Files: 10679825, 8359852, 8204920 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50, 1.21.44, 1.21.43, 1.21.41, 1.21.40, 1.21.30, 1.21.21, 1.21.20, 1.21.2, 1.21, 1.20.80, 1.20.70, 1.20.60, 1.20.50, 1.20.40, 1.20.1, 1.20, 1.19.23, 1.19.20, 1.19.10, 1.19, 1.18.31, 1.18.30, 1.18.12, 1.18.10, 1.18.2, 1.18.1, 1.18
+002. Higher Discount From Cured Villagers | Project ID: 1553947 | Files: 9398806, 8314796 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10
+003. Pickup & Carry | Project ID: 1251469 | Files: 10330671 | Versions: 26.70
+004. Immortal Dogs | Project ID: 1563137 | Files: 10121203 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10
+005. More Body Actions + Pickup & Carry | Project ID: 1251488 | Files: 10331126 | Versions: 26.70
+006. More Body Actions | Project ID: 1251477 | Files: 10330780 | Versions: 26.70
+007. Multiplayer Waypoint System | Project ID: 1251547 | Files: 10329983 | Versions: 26.70
+008. Better Skin Deep | Project ID: 1851163 | Files: 10714866 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.10, 26.0, 1.21.130, 1.21.120, 1.21.100, 1.21.90, 1.21.80
+009. Vein Miner + Tree Miner | Project ID: 1348654 | Files: 10495970 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50
+010. Holograms on Dropped Items | Project ID: 1245891 | Files: 10330526 | Versions: 26.70
+011. Silk Touch Spawners | Project ID: 1245723 | Files: 10331439 | Versions: 26.70
+012. Furniture - Block Decor 2.0 | Project ID: 1262584 | Files: 10595884 | Versions: 26.70, 26.63, 26.62, 26.60
+013. Builder's Wand | Project ID: 1607193 | Files: 10210918 | Versions: 26.70, 26.63, 26.62, 26.60
+014. Java Regeneration & Saturation | Project ID: 1612552 | Files: 10710330 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50, 1.21.44, 1.21.43, 1.21.41, 1.21.40, 1.21.30, 1.21.21, 1.21.20, 1.21.2, 1.21, 1.20.80, 1.20.70, 1.20.60, 1.20.50, 1.20.40, 1.20.1, 1.20
+015. Morphing Bracelet | Project ID: 1173729 | Files: 10415814 | Versions: 26.70
+016. Structures In Just One Click | Project ID: 1341505 | Files: 10652697 | Versions: 26.70, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0
+017. OTG Backpack | Project ID: 1494679 | Files: 10640794 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0
+018. Connected Glass | Project ID: 1577436 | Files: 10460149 | Versions: 26.70
+020. Tree Physics | Project ID: 1637819 | Files: 10540790 | Versions: 26.70, 26.60, 26.50, 26.40, 26.30
+021. Mob News - Talking Mobs | Project ID: 1700989 | Files: 10527147 | Versions: 26.70, 26.63, 26.62, 26.60
+022. Sync Minecraft Time | Project ID: 1245904 | Files: 10331251 | Versions: 26.70
+023. Kaleidoscope Cookery | Project ID: 1673664 | Files: 10658710 | Versions: 26.70, 26.63, 26.62, 26.60
+024. monoDeco Gen 7 Furniture | Project ID: 1499320 | Files: 10439479 | Versions: 26.70
+025. Turbo Commands | Project ID: 1224852 | Files: 10331367 | Versions: 26.70
+026. Core Craft: Ambience Add-On | Project ID: 1830359 | Files: 10407022 | Versions: 26.70, 26.63, 26.62, 26.60
+027. ZenXveda Dynamic Lights | Project ID: 1591064 | Files: 10650912 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50, 1.21.44, 1.21.43, 1.21.41, 1.21.40, 1.21.30, 1.21.21, 1.21.20, 1.21.2, 1.21, 1.20.80, 1.20.70, 1.20.60, 1.20.50, 1.20.40, 1.20
+028. DH Animals+ | Project ID: 1871265 | Files: 10653521 | Versions: 26.70, 26.0, 1.21.90
+029. Advanced Building | Project ID: 1869026 | Files: 10587332 | Versions: 26.70
+030. Simmerfield: Farming & Cooking | Project ID: 1763044 | Files: 10582975 | Versions: 26.70, 26.60, 26.50
+031. Frame & Pane | Project ID: 1625316 | Files: 10644238 | Versions: 26.70
+032. Effortless Structure | Project ID: 1508514 | Files: 10574743 | Versions: 26.70
+033. Meadow Life – Cozy Farming | Project ID: 1850350 | Files: 10423480 | Versions: 26.70, 26.63
+034. Essential Utilities | Project ID: 1612587 | Files: 10405730 | Versions: 26.70, 26.60
+035. Bloom & Harvest | Project ID: 1873883 | Files: 10295537 | Versions: 26.70
+036. Gacha Pet | Project ID: 1740540 | Files: 10668433 | Versions: 26.70
+037. Realistic Blocks | Project ID: 1892116 | Files: 10503278 | Versions: 26.70, 1.21.132, 1.21.94
+038. Blueprint Builder: Auto Build Drone | Project ID: 1830652 | Files: 10607582 | Versions: 26.70, 26.63, 26.62, 26.60
+039. Cozy Home | Project ID: 1855486 | Files: 10706463 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122
+040. Manual Pickup | Project ID: 1811716 | Files: 10515080 | Versions: 26.70
+041. Smart Storage – Remastered | Project ID: 1775557 | Files: 10569600 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12
+042. Living Room Decor | Project ID: 1756451 | Files: 10657711 | Versions: 26.70, 26.63, 26.50
+043. Keep Inventory (achievement friendly) | Project ID: 1472433 | Files: 10606940 | Versions: 26.70, 26.63, 26.62, 26.60
+045. Construct | Project ID: 1283139 | Files: 10222572 | Versions: 26.70
+046. Nasa's Furniture Mega Pack | Project ID: 1853780 | Files: 10667720 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0
+047. Um Furniture | Project ID: 1865731 | Files: 10648261 | Versions: 26.70
+048. Waypoint Charm | Project ID: 1870813 | Files: 10516050 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40
+049. Sakura Zen – Cozy Furniture | Project ID: 1878931 | Files: 10528039 | Versions: 26.70
+052. Nostalgic Textures | Project ID: 1666325 | Files: 10683362 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40
+053. Solar Shaders | Project ID: 1463324 | Files: 10275694 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10
+054. Night Vision Universal | Project ID: 1273000 | Files: 10450585 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101
+055. RG Shader – RenderDragon | Project ID: 1238974 | Files: 10461360 | Versions: 26.70, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50, 1.21.44, 1.21.43, 1.21.41, 1.21.40, 1.21.30, 1.21.21, 1.21.20, 1.21.2, 1.21
+056. FPS Optimizer | Project ID: 1329273 | Files: 10304424 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40
+057. BSLB Dreamy Visuals | Project ID: 1382066 | Files: 10189505 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120
+058. Newb Complementary Shader | Project ID: 1246515 | Files: 10704931 | Versions: 26.70
+059. Buildmatica | Project ID: 1742682 | Files: 10323261 | Versions: 26.70
+060. PandaMine Fullbright | Project ID: 1305526 | Files: 10735899 | Versions: 26.70
+061. Better Days Played | Project ID: 1135175 | Files: 10183446 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50
+062. Revolution Vibrant Visuals Renewed | Project ID: 1269725 | Files: 10705093 | Versions: 26.70
+063. Ultimate Night Vision | Project ID: 1449852 | Files: 10469938 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90
+064. Outline Texture Pack | Project ID: 1384057 | Files: 10645351 | Versions: 26.70
+065. Enchantment Outlines | Project ID: 1757493 | Files: 10643651 | Versions: 26.70
+066. Definitive Vibrant Visuals | Project ID: 1366035 | Files: 10705072 | Versions: 26.70
+067. Reef's Better Leaves | Project ID: 1499591 | Files: 10581840 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.120, 1.21.100, 1.21.90, 1.21.71, 1.21.70, 1.21.50, 1.21.43, 1.21.40, 1.21
+068. Horizon Shader | Project ID: 1725616 | Files: 10326342 | Versions: 26.70
+069. DARK SOFT VISUALS | Project ID: 1733274 | Files: 10687288 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.10, 26.0, 1.21.130, 1.21.120
+070. THLanguage Bedrock | Project ID: 1294819 | Files: 10300619 | Versions: 26.70
+071. Mirai Shaders | Project ID: 1820568 | Files: 10266929 | Versions: 26.70
+072. ZenXveda Shaders | Project ID: 1577632 | Files: 10652197 | Versions: 26.70, 26.63, 26.62, 26.60
+073. Optimum Realism | Project ID: 973113 | Files: 10575306 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50, 1.21.44, 1.21.43, 1.21.41, 1.21.40, 1.21.30, 1.21.21, 1.21.20, 1.21.2, 1.21, 1.20.80, 1.20.70, 1.20.60, 1.20.50, 1.20.40, 1.20.1, 1.20
+074. PandaMine's 3D Skin Layer | Project ID: 1318168 | Files: 10384849 | Versions: 26.70
+075. Newb X Dragon Shader | Project ID: 1246482 | Files: 10703681 | Versions: 26.70
+076. House Builder | Project ID: 1557359 | Files: 10266288 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20
+077. Mob Crops | Project ID: 1184713 | Files: 10260035 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.111, 1.21.80
+078. Modern Furniture | +750 Blocks | Project ID: 829201 | Files: 10665376 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.18.30, 1.18.12, 1.18.10, 1.18.2, 1.18.1, 1.18, 1.15
+079. FURNICRAFT ~ Furniture | Project ID: 1298992 | Files: 10325736 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0
+080. Asian Furniture | Project ID: 1822743 | Files: 9746586 | Versions: 26.60, 26.50, 26.40, 26.30
+081. FPS Booster Plus | Project ID: 1737182 | Files: 10599837 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80
+082. Peak Performance (FPS Booster) | Project ID: 1846166 | Files: 10692121 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50
+083. OptiMax | Ultimate FPS Boost Pack | Project ID: 1284119 | Files: 10351659 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0
+086. VulkanCore | Project ID: 1527671 | Files: 9541963 | Versions: 26.60, 26.50
+092. Better Weather Glass | Project ID: 1793640 | Files: 10736997 | Versions: 26.60, 26.50, 26.40, 26.0, 1.21.130, 1.21.100, 1.21.80
+097. Untamed Wilds Port | Project ID: 1853588 | Files: 10740585 | Versions: 26.70
+099. Prop Hunt | Project ID: 1796388 | Files: 10214963 | Versions: 26.70, 26.63, 26.62, 26.60, 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10, 26.3, 26.0.02, 26.0, 1.21.132, 1.21.131, 1.21.130, 1.21.124, 1.21.123
+101. Wilderness | Project ID: 1405926 | Files: 7469423 | Versions: 1.21.132, 1.21.131, 1.21.130
+103. FarmTech | Project ID: 1516491 | Files: 10214609 | Versions: 26.70, 26.10, 26.0
+108. SepWorks FPS Booster | Project ID: 1777346 | Files: 10727839 | Versions: 26.50, 26.40
+110. Boosted FPS | Project ID: 1312080 | Files: 9255253 | Versions: 26.50, 26.40
+116. BONY162 Furniture Addon | Project ID: 1272637 | Files: 10449298 | Versions: 1.21.130, 1.21.124, 1.21.123, 1.21.122, 1.21.121, 1.21.120, 1.21.114, 1.21.111, 1.21.101, 1.21.100, 1.21.94, 1.21.93, 1.21.92, 1.21.90, 1.21.82, 1.21.81, 1.21.80, 1.21.73, 1.21.72, 1.21.71, 1.21.70, 1.21.61, 1.21.60, 1.21.51, 1.21.50, 1.21.44, 1.21.43, 1.21.41, 1.21.40, 1.21.30, 1.21.21, 1.21.20
+119. Tame A Animals! | Project ID: 1764760 | Files: 10648254 | Versions: 26.50, 26.40, 26.30, 26.20, 26.13, 26.12, 26.11, 26.10
+122. Realístic Farm | Project ID: 1789454 | Files: 10623519 | Versions: 26.60, 26.50, 26.40, 26.30, 26.20
+
+DANH SACH CHUA DU FILE ID:
+019. Immortal Horses | https://www.curseforge.com/api/v1/mods/1746779/files/10656840/download
+050. Tree Capitator | https://www.curseforge.com/api/v1/mods/1870813/files/10727509/download
+051. Bare Bones Enhanced | https://www.curseforge.com/api/v1/mods/1640063/files/10739937/download
+084. Bedrock Minimap & Compass | https://www.curseforge.com/api/v1/mods/1757641/files/10722463/download
+085. Realistic Koi | https://www.curseforge.com/api/v1/mods/1915066/files/10699819/download
+087. Distant Horizons PE — Bedrock Distant Terrain (Unofficial) | https://github.com/FavoringFoil427/Distant-Horizons-UNOFFICIAL_MCPE
+088. Dragon Riders: Hatch, Train & Fly | https://www.curseforge.com/minecraft-bedrock/addons/dragon-riders-hatch-train-fly
+089. Planes & Aircraft+ | https://www.curseforge.com/minecraft-bedrock/addons/planes-aircraft
+090. Mutant Mounts | https://www.curseforge.com/minecraft-bedrock/addons/mutant-mounts-tame-ride-mutant-mobs
+091. Footprints: Snow, Sand & Mud Tracks | https://www.curseforge.com/minecraft-bedrock/addons/footprints-snow-sand-mud-tracks
+094. Living Villages+ | https://www.curseforge.com/minecraft-bedrock/addons/living-villages-villager-cities-jobs-trains-raids
+095. PvP Academy | https://www.curseforge.com/minecraft-bedrock/addons/pvp-academy
+096. Coopworks | https://www.curseforge.com/minecraft-bedrock/addons/coopworks
+098. Pixels Real Fishing | https://www.curseforge.com/minecraft-bedrock/addons/pixels-real-fishing
+102. Animals Block | https://www.curseforge.com/minecraft-bedrock/addons/animals-block-achievement-friendly
+104. Realistic Lifestock | https://www.curseforge.com/minecraft-bedrock/addons/realistic-lifestock
+105. Warthogs | https://www.curseforge.com/minecraft-bedrock/addons/warthogs
+106. Better FPS | https://www.curseforge.com/minecraft-bedrock/texture-packs/better-fps-fps-boost
+107. Turbo FPS Boost | https://www.curseforge.com/minecraft-bedrock/texture-packs/turbo-fps-boost
+109. Light FPS | https://www.curseforge.com/minecraft-bedrock/texture-packs/light-fps
+111. Optidium | https://www.curseforge.com/minecraft-bedrock/texture-packs/optidium
+112. Boostify FPS | https://www.curseforge.com/minecraft-bedrock/texture-packs/boostify-fps
+113. Kraftoid’s Modern Furniture | https://www.curseforge.com/minecraft-bedrock/addons/kraftoids-modern-furniture-add-on
+114. Furniture Expansion - Vanilla Styled | https://www.curseforge.com/minecraft-bedrock/addons/furniture-expansion
+115. Bex’s Furniture! | https://www.curseforge.com/minecraft-bedrock/addons/bexs-furniture
+117. Furniture Craft | https://www.curseforge.com/minecraft-bedrock/addons/furniture-craft
+118. Lazy Farmer: Auto Ranch | https://www.curseforge.com/minecraft-bedrock/addons/lazy-farmer-auto-ranch-auto-feed-wool-collect
+120. AFK Farms | https://www.curseforge.com/minecraft-bedrock/addons/afk-farms-36-automated-multi-block-farms
+121. Sky Block Shop | https://www.curseforge.com/minecraft-bedrock/addons/sky-block-shop
+123. Mob Grind | https://www.curseforge.com/minecraft-bedrock/addons/mob-grind
+126. Faithful Bedrock Twin Pack | https://www.curseforge.com/minecraft-bedrock/texture-packs/faithful-bedrock-edition-twin-pack-32x-64x
+127. Clearstone Forged 64x | https://www.curseforge.com/minecraft-bedrock/texture-packs/faithful-style-bedrock-clearstone-forged-64x
+128. Faithful Unified v3.7 | https://www.curseforge.com/minecraft-bedrock/texture-packs/faithful-bedrock-edition-unified-pack-v3-7
+
+DANH SACH DA TAT TAI TRUC TIEP:
+044. Farm & Feast
+093. Forged & Wild
+100. R.I.O Ascension
+124. Survival Reworked
+125. Realistic Survival
